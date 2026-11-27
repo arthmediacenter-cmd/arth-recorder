@@ -1,0 +1,24 @@
+# Arth Recorder
+
+Downloads of Arth Recorder, the home recorder for Live TV in Arth on iPhone
+and Apple TV. It runs on a computer that stays on at home and records your
+Live TV even when your iPhone is asleep or away.
+
+Get the files from [Releases](../../releases/latest):
+
+- **Windows**: `Arth-Recorder-win-x64-<version>.zip`, a tray app for 64-bit
+  Windows 10 and 11. It is not code-signed, so Windows may show "Windows
+  protected your PC" the first time: choose More info, then Run anyway.
+  Allow it on private networks when Windows Firewall asks.
+- **Linux**: `Arth-Recorder-linux-x64-<version>.zip` or `-arm64-`, the
+  `arth-recorder` command as one static program. Install FFmpeg 7 or newer
+  (for example `sudo apt install ffmpeg`), then run `./arth-recorder`.
+- **Docker**: `Arth-Recorder-Docker-<version>.zip` for a Raspberry Pi 4 or 5
+  (64-bit), a Linux PC or a NAS (amd64 and arm64). Unpack it, set your time
+  zone in `docker-compose.yml`, then run `docker compose up -d`.
+
+Then open Arth, go to Settings > Live TV > Recordings > Arth Recorder, and
+enter the six-digit pairing code the recorder shows.
+
+The packages include FFmpeg (LGPL 2.1 or later) and Comskip (GPL-2.0) as
+separate programs, with their licences and source.
