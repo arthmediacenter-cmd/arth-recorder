@@ -6,6 +6,10 @@ Live TV even when your iPhone is asleep or away.
 
 Get the files from [Releases](../../releases/latest):
 
+- **Mac**: `Arth-Recorder-mac-<version>.zip`, a menu bar app for macOS on
+  Apple silicon and Intel, signed and notarised by Apple. FFmpeg and Comskip
+  come inside the app. Unzip it, move Arth Recorder to Applications and open
+  it.
 - **Windows**: `Arth-Recorder-win-x64-<version>.zip`, a tray app for 64-bit
   Windows 10 and 11. It is not code-signed, so Windows may show "Windows
   protected your PC" the first time: choose More info, then Run anyway.
