@@ -21,8 +21,17 @@ Get the files from [Releases](../../releases/latest):
   (64-bit), a Linux PC or a NAS (amd64 and arm64). Unpack it, set your time
   zone in `docker-compose.yml`, then run `docker compose up -d`.
 
-Then open Arth, go to Settings > Live TV > Recordings > Arth Recorder, and
-enter the six-digit pairing code the recorder shows.
+Then pair it with Arth. The recorder shows a six-digit pairing code that
+changes every 5 minutes.
+
+- **iPhone**: go to Settings > Live TV > Recordings > Arth Recorder, pick the
+  recorder and enter the code.
+- **Apple TV**: open Live TV, choose Recordings at the top, then Record On in
+  the list on the left. Pick the recorder under Nearby Recorders and enter the
+  code. You don't need an iPhone for this.
+
+Each iPhone and Apple TV pairs on its own. If Arth doesn't find the recorder,
+turn on Local Network for Arth in the device's privacy settings.
 
 The packages include FFmpeg (LGPL 2.1 or later) and Comskip (GPL-2.0) as
 separate programs, with their licences and source.
